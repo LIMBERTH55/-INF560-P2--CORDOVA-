@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Potosí - Villa Imperial</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">Potosí Turístico</div>
+            <button class="menu-toggle" id="mobile-menu">☰</button>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#atractivos">Atractivos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Descubre la Magia de Potosí</h1>
+                <p>Patrimonio histórico y natural de relevancia mundial.</p>
+                <button class="cta-btn" onclick="location.href='#atractivos'">Explorar Ahora</button>
+            </div>
+        </section>
+
+        <section id="atractivos" class="container">
+            <h2>Nuestros Atractivos</h2>
+            <div class="programas">
+                <article class="carta">
+                    <div class="contenedor-foto">
+                        <img src="https://scontent.flpb2-1.fna.fbcdn.net/v/t39.30808-6/657395508_2033393100930821_4858791004674139819_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=13d280&_nc_ohc=mK-DacMosKUQ7kNvwExqPHP&_nc_oc=AdqcobLoSqbYAy1uUfZ-LUaHn7C5Qd2L-rsIK9rDhK5NwfOYl4Kar08iXPB1V1v0bFY&_nc_zt=23&_nc_ht=scontent.flpb2-1.fna&_nc_gid=d4Ct9FfJ6Z8JZ11cGe95LQ&_nc_ss=7a32e&oh=00_AfwgValYgXpUr0zZzRKR8F5R2KhCL5ovabnq2k1ZaeQB5w&oe=69CB865E" alt="Casa de la Moneda" class="imagen-carta">
+                    </div>
+                    <h3>Casa de la Moneda</h3>
+                    <p>Símbolo de la minería potosina y el patrimonio colonial boliviano.</p>
+                    <button class="btn-info">+ Info</button>
+                </article>
+
+                <article class="carta">
+                    <div class="contenedor-foto">
+                        <img src="https://scontent.flpb2-1.fna.fbcdn.net/v/t39.30808-6/658830941_2034416540828477_7864497375227075608_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=13d280&_nc_ohc=ekKDXfiaUHoQ7kNvwHt9EF_&_nc_oc=AdqXgNRlIZpjZ2PEIOn1jlXk6KYWmYaA4Qqd6iXhqbEMb7d-YYCKGNxwbh3-JEzQqBI&_nc_zt=23&_nc_ht=scontent.flpb2-1.fna&_nc_gid=ZWPG2u4Vur1sHt6Z65I9LQ&_nc_ss=7a32e&oh=00_Afxae8f36krUdQ0A7lzdT6-A3s9QcunxDVX9u1OJXqxtsQ&oe=69CBD97D" alt="Cerro Rico" class="imagen-carta">
+                    </div>
+                    <h3>Cerro Rico</h3>
+                    <p>Mina histórica y símbolo identitario de la Villa Imperial.</p>
+                    <button class="btn-info">+ Info</button>
+                </article>
+
+                <article class="carta">
+                    <div class="contenedor-foto">
+                        <img src="https://scontent.flpb2-1.fna.fbcdn.net/v/t39.30808-6/656672034_2034418684161596_8617386819667455933_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=13d280&_nc_ohc=uR7qjM1hd_YQ7kNvwE21BaW&_nc_oc=AdrqfBySIT0e2XT_uZLa_5NB3YaujedV3DvB4p0W0ZKS4bc7tOE6SwFnrUHeOCwGxJI&_nc_zt=23&_nc_ht=scontent.flpb2-1.fna&_nc_gid=ShxBY-d0oFokBQOBfsSOxA&_nc_ss=7a32e&oh=00_AfzGaM-4SKQ-e9FHQan-P3dw_h8ZjGyzIa5zu_vj_S0uyg&oe=69CBF339" alt="Salar de Uyuni" class="imagen-carta">
+                    </div>
+                    <h3>Salar de Uyuni</h3>
+                    <p>El desierto de sal más extenso del mundo, un paisaje natural único.</p>
+                    <button class="btn-info">+ Info</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto" class="container">
+            <h2>Contáctanos</h2>
+            <form id="contact-form">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <textarea placeholder="¿En qué podemos ayudarte?"></textarea>
+                <button type="submit" class="cta-btn">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="modal-info" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <div id="modal-cuerpo"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p> © 2026 - Carrera de Ingeniería Informática (UATF)</p>
+            <p>Potosí, Bolivia</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
